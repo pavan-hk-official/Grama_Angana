@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "68786266949",
+    "project_id": "grama-10432",
+    "storage_bucket": "grama-10432.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68786266949:android:7d9dee9f50dc62c66e142c",
+        "android_client_info": {
+          "package_name": "com.example.grama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJDKNHyVFLoLR5A8gsf-d9mWWiY0CDXCQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
